@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dirtline privacy policy | Rootshed</title>
+<meta name="description" content="What the Dirtline app collects, what leaves your phone, who receives it, how long it is kept and how to delete it.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../logo.svg" type="image/svg+xml">
+<script src="../../theme-init.js"></script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#policy">Skip to the policy</a>
+
+<header class="bar">
+  <a class="bar__home" href="../../" aria-label="Rootshed home"><img class="bar__logo" src="../../logo.svg" alt="" width="40" height="40"></a>
+  <span class="bar__name">rootshed</span>
+  <nav class="bar__nav bar__nav--plain" aria-label="Main">
+    <a href="../../">Home</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="policy" class="doc">
+  <h1>Dirtline privacy policy</h1>
+  <p class="doc__meta">Effective 15 December 2026. Publisher: Rootshed. App: Dirtline for Android and iOS (<code>dev.rootshed.trailnav</code>).</p>
+
+  <section aria-labelledby="short">
+    <h2 id="short">The short version</h2>
+    <ul>
+      <li>Dirtline works without an account. Your routes, rides and maps then stay on your phone.</li>
+      <li>The app uses your precise location to show where you are and to record a ride that you start.</li>
+      <li>Your location leaves the phone in four cases, each described below. You sync rides to your account, you send a trail report, the app asks a routing server for a route, or the app fetches map data for the area around you.</li>
+      <li>Usage analytics are off until you turn them on. They hold no location.</li>
+      <li>The app has no ads and no advertising identifier, and it does not track you across other apps or websites. We do not sell your data.</li>
+      <li>You can delete your account in the app. The synced copy on our server is deleted at once.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="location">
+    <h2 id="location">Location</h2>
+    <p>Dirtline asks for your precise location while you use the app. It uses it to show your position on the map and on your route, to guide you, and to record the track of a ride you start.</p>
+    <p>On Android, a ride you start keeps recording with the screen off. A foreground service does this, and it shows a notification for as long as it runs. The app does not ask for the "all the time" background location permission.</p>
+    <p>Position fixes and ride tracks are stored on your phone. Location leaves the phone only in these cases.</p>
+    <ul>
+      <li><strong>Sync.</strong> If you sign in, your recorded ride tracks are copied to our server. A track holds the points you rode, the start and end time, and the moving time. See <a href="#content">Routes, rides and saved places</a>.</li>
+      <li><strong>Trail reports.</strong> A report you send carries the position it was made at. See <a href="#reports">Trail reports</a>.</li>
+      <li><strong>Routing.</strong> When the app plans a route online, it sends the route's start, stops and end to a routing server. The start can be your current position. When the app plans the route on the phone, it sends no route points.</li>
+      <li><strong>Map data.</strong> The app fetches maps and land data for the area you view, the areas you save, and the area around where you are. See <a href="#maps">Map data and routing hosts</a>.</li>
+    </ul>
+    <p>Usage analytics never contain your location.</p>
+  </section>
+
+  <section aria-labelledby="content">
+    <h2 id="content">Routes, rides and saved places</h2>
+    <p>The routes you plan, the rides you record, your riding zones, staging areas, trips and downloaded maps are saved on your phone.</p>
+    <p>If you sign in, the app syncs your routes, ride tracks, riding zones, staging areas and trips to our server, which is called trailnavd. We use this copy to keep your data across your devices and to restore it. Downloaded maps are not synced.</p>
+    <p>We keep the synced copy until you delete an item or delete your account. Signing out stops the sync and leaves everything on your phone.</p>
+  </section>
+
+  <section aria-labelledby="account">
+    <h2 id="account">Account and sign-in</h2>
+    <p>An account is optional. You sign in with Google or with Apple. We do not see or store your password.</p>
+    <p>The sign-in provider gives the app your name, your email address and a signed token. The app keeps your name and email on your phone to show which account is signed in.</p>
+    <p>The app sends the signed token to our server to prove who you are. The token can contain your email address. Our server reads the provider's identifier for your account from the token and stores only the provider name and that identifier. It does not store your name or your email address.</p>
+    <p>Our server also stores session records for your signed-in devices. The session keys are stored as hashes, and a session that is not used expires.</p>
+    <p>Google and Apple handle your sign-in under their own privacy policies.</p>
+  </section>
+
+  <section aria-labelledby="reports">
+    <h2 id="reports">Trail reports</h2>
+    <p>You can report a blocked trail, a hazard, trail conditions or a map error. Sending a report needs an account.</p>
+    <p>A report holds its type and reason, an optional note of up to 200 characters, the trail segment, the position it was made at with the GPS accuracy, and the time. Do not put personal details in the note.</p>
+    <p>Reports are shared. Other riders see a report on their map with its position, time and note. They do not see who sent it. Our server links the report to your account so that you can delete it and so that we can limit abuse.</p>
+    <p>When you confirm or flag another rider's report, our server records that with your account so that each rider counts once.</p>
+    <p>Most reports stop showing on their own. A blocked-trail report lasts 14 days, a hazard 7 days and a conditions report 2 days. A rider who confirms it is still there restarts that time, and two riders who say it is gone clear it. A map error report has no set end date.</p>
+    <p>To load reports for your saved map areas, the app sends the bounds of those areas to our server. This works without an account.</p>
+  </section>
+
+  <section aria-labelledby="maps">
+    <h2 id="maps">Map data and routing hosts</h2>
+    <p>To draw the map and check where riding is allowed, the app downloads data from these hosts. Each request shows the host your IP address and the area of the map that was asked for, which can be the area around you. The requests do not carry your account.</p>
+    <ul>
+      <li><strong>Our map pack host</strong>, for offline map packs and trail data.</li>
+      <li><strong>OpenFreeMap</strong>, for base map tiles and map fonts.</li>
+      <li><strong>A public elevation dataset hosted on Amazon S3</strong>, for terrain.</li>
+      <li><strong>US Forest Service and Bureau of Land Management map services</strong>, for road, trail and land-use data.</li>
+      <li><strong>A BRouter routing server</strong>, for online route planning and for the routing data used to plan routes on the phone.</li>
+    </ul>
+    <p>Place search runs on your phone from place names stored in the app. It sends nothing.</p>
+  </section>
+
+  <section aria-labelledby="analytics">
+    <h2 id="analytics">Usage analytics</h2>
+    <p>Analytics are optional and off until you choose to share. You can change the choice at any time in the app's privacy settings.</p>
+    <p>If you turn sharing on, the app records moments such as "app opened", "route planned", "ride started", "signal lost" and "ride ended". An event can carry a few details, such as the vehicle type, the distance in kilometres, or which option you picked. Events hold no position, no route and no place name.</p>
+    <p>Each event also carries the app name and version, the platform (Android or iOS), the time, a random number for the event, a random session number that changes each time the app starts, a random install number, and your sharing choice. The install number is created on your phone with the first event. It is not your account, your device's hardware identifier or an advertising identifier.</p>
+    <p>Events wait on your phone and are sent to our analytics collector when there is signal. We use them to find what breaks and to decide what to improve. A second, separate choice lets us count your events in totals pooled from many riders.</p>
+    <p>If you turn all sharing off, the app deletes the events still waiting on your phone and deletes the install number.</p>
+  </section>
+
+  <section aria-labelledby="purchases">
+    <h2 id="purchases">Purchases</h2>
+    <p>Dirtline Pro is a subscription sold through the store on your phone, Google Play or the App Store. The store takes the payment. We never receive your card or bank details.</p>
+    <p>The app asks the store whether your subscription is active and keeps that answer on your phone. Our server does not receive your purchases. If you share analytics, a completed purchase is recorded as an event with the plan name and whether it began as a trial.</p>
+    <p>Google and Apple handle purchases under their own privacy policies.</p>
+  </section>
+
+  <section aria-labelledby="none">
+    <h2 id="none">What the app does not do</h2>
+    <ul>
+      <li>It shows no ads and uses no advertising identifier.</li>
+      <li>It does not track you across other companies' apps or websites.</li>
+      <li>It contains no crash reporting service.</li>
+      <li>It does not read your contacts, photos, camera or microphone.</li>
+      <li>We do not sell your data.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="delete">
+    <h2 id="delete">Keeping and deleting your data</h2>
+    <dl>
+      <dt>Data on your phone</dt>
+      <dd>It stays until you delete it in the app, clear the app's data or uninstall the app. The name and email from your sign-in stay on the phone after you sign out or delete your account, until you clear the app's data or uninstall.</dd>
+      <dt>One synced item</dt>
+      <dd>Delete a route, ride, zone, staging area or trip in the app and its content is removed from our server at the next sync. A marker that the item was deleted stays with your account so your other devices remove it too.</dd>
+      <dt>One trail report</dt>
+      <dd>Delete a report in the app and it leaves the map at once. Our server erases the note and rounds the position to two decimal places, which is about one kilometre. The remaining record is removed once it is at least 30 days old.</dd>
+      <dt>Your account</dt>
+      <dd>Open the account screen in the app and choose Delete account. This needs signal. Our server deletes your account, your sessions, the synced copy of your routes, ride tracks, zones, staging areas and trips, and your confirmations and flags, at once. Your reports are cut off from your account and treated like deleted reports. The copy on your phone stays until you delete it there.</dd>
+      <dt>Analytics</dt>
+      <dd>Turn sharing off to delete the events waiting on your phone and the install number.</dd>
+      <dt>Subscription</dt>
+      <dd>Deleting your account does not cancel a subscription. Cancel it in Google Play or the App Store.</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="children">
+    <h2 id="children">Children</h2>
+    <p>Dirtline is not for children under 13, and we do not knowingly collect data from them. If you believe a child under 13 has used the app with an account, contact us so that we can remove the account.</p>
+  </section>
+
+  <section aria-labelledby="changes">
+    <h2 id="changes">Changes to this policy</h2>
+    <p>When we change this policy, we publish the new version on this page and change the effective date at the top.</p>
+  </section>
+
+  <section aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact</h2>
+    <p>Rootshed publishes Dirtline. For any question about this policy or your data, write to <a href="mailto:support@rootshed.dev">support@rootshed.dev</a>.</p>
+  </section>
+</main>
+
+<footer id="contact" class="foot">
+  <div class="foot__inner">
+    <span class="foot__name">rootshed</span>
+    <a href="mailto:support@rootshed.dev">support@rootshed.dev</a>
+  </div>
+</footer>
+</body>
+</html>

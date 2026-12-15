@@ -3,6 +3,11 @@
 Static home page for the Rootshed studio. Plain HTML and CSS plus two small first-party scripts for the theme switch; no third-party code, no
 trackers, nothing fetched at runtime, so `dist/` can be served from anywhere.
 
+## Pages
+
+- `src/index.html` is the home page.
+- `src/dirtline/privacy/index.html` is the Dirtline privacy policy, served at `/dirtline/privacy/`. A directory under `src/` keeps its path in `dist/`.
+
 ## Build
 
 Needs a POSIX shell and `sed`.
