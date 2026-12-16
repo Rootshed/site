@@ -23,7 +23,7 @@ esac
 
 rm -rf dist
 mkdir dist
-cp src/* dist/
+cp -R src/. dist/
 
 SITE_URL=${SITE_URL%/}
 if [ -z "$SITE_URL" ]; then
